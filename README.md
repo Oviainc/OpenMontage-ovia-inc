@@ -1,3 +1,6 @@
+> **Ovia Inc fork** — We maintain this fork of [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) to evaluate agentic video production — 12 pipelines that turn an AI coding assistant into a production studio — for film and virtual-production work, where our background includes technical roles in that industry. Upstream credit: the OpenMontage team. License: AGPL-3.0 (see LICENSE) — note that AGPL terms apply to anything built on it. The upstream project is documented below.
+
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/monty-dark.svg">
