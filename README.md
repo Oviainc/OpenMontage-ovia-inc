@@ -1,6 +1,34 @@
-> **Ovia Inc fork** — We maintain this fork of [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) to evaluate agentic video production — 12 pipelines that turn an AI coding assistant into a production studio — for film and virtual-production work, where our background includes technical roles in that industry. Upstream credit: the OpenMontage team. License: AGPL-3.0 (see LICENSE) — note that AGPL terms apply to anything built on it. The upstream project is documented below.
+![Ovia Inc — OpenMontage showcase frame from the repo assets: an agentic video production result](assets/showcase.jpg)
 
+# OpenMontage, on the OVIA shelf
 
+> **Ovia Inc fork.** This repository is a fork of [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage), kept by Ovia Inc Studio Lab. Upstream credit: the OpenMontage team and the upstream contributors. Licence: AGPL-3.0 (see LICENSE in this repository); the AGPL terms apply to anything built on this code, and that limit is part of the evaluation.
+
+## What this is, and why we hold it
+
+OpenMontage presents itself as the first open source agentic video production system: 12 production pipelines, more than 100 tools and hundreds of agent skill and production knowledge files that turn an AI coding assistant into a video production studio. A request in plain language drives research, scripting, asset generation, editing and final composition, and the system can build a finished piece from real motion clips drawn from free stock footage and open archives, not only from animated stills.
+
+On our shelves OpenMontage is the production system seat of the video and virtual production group, beside the capture and perception seats held in the same group. Video is a standing output of the studio, and a pipeline system that an agent can run end to end is the shape we evaluate first for that work.
+
+## Story
+
+The upstream project opened on March 29, 2026, and grew quickly around a simple claim: the assistant should handle the whole production, not only the edit. We forked the project on September 21, 2026, at the September 2026 snapshot, for the collection to study complete agentic production in working code. What we evaluate: pipeline coverage against real briefs, the skill and knowledge file structure that teaches the agent production craft, asset sourcing discipline and rights handling for stock and archive material, render reliability, and the practical weight of the AGPL-3.0 licence on anything the studio would ship from it. The fit runs across our work in virtual production, where this is a direct candidate; AI agents, where the pipeline is an agent workflow at production scale; context engineering, where the knowledge files are context design in practice; and BI and data work, where reporting and explanation videos are a recurring need.
+
+### OVIA en français
+
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines: des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout. OpenMontage occupe, sur nos étagères, le siège de système de production du groupe vidéo et production virtuelle: 12 chaînes de production, plus de 100 outils et des centaines de fichiers de compétences qui transforment un assistant de codage en studio vidéo. Nous évaluons la couverture des chaînes, la discipline des sources, la fiabilité des rendus et le poids pratique de la licence AGPL-3.0. Licence: AGPL-3.0; tout le crédit revient à l'équipe OpenMontage et aux contributeurs amont.
+
+### OVIA en español
+
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier ámbito: sistemas que responden, aprenden, crean, sumergen, aseguran y duran, todo gestionado de principio a fin. OpenMontage ocupa, en nuestros estantes, el asiento de sistema de producción del grupo de vídeo y producción virtual: 12 cadenas de producción, más de 100 herramientas y cientos de archivos de habilidades que convierten un asistente de codificación en un estudio de vídeo. Evaluamos la cobertura de las cadenas, la disciplina de las fuentes, la fiabilidad de los renderizados y el peso práctico de la licencia AGPL-3.0. Licencia: AGPL-3.0; todo el crédito es del equipo de OpenMontage y de los colaboradores originales.
+
+## OVIA modifications and sync
+
+Our modifications are limited to this README header and repository metadata unless stated otherwise. The code is unchanged from the fork point. Sync status at this pass, December 7, 2026: diverged, ahead 1 documentation commit, behind 277 upstream commits. No sync was applied in this pass; a reviewed sync is the recommendation. Upstream ships no translated README editions of its own. Note on upstream naming: the fork point note named the original author account; the upstream project now sits under the OpenMontageInc organisation, which is the parent recorded for this fork.
+
+Related in the collection: openscreen-community-ovia-inc carries the capture seat beside this production system, and OVIA-INC-MiniCPM-V holds the perception layer for image and video material in the same group.
+
+---
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/monty-dark.svg">
